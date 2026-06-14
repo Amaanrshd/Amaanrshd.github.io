@@ -2,27 +2,30 @@
 
 🎓 Future Computer Science Student at Saarland University (VSI MINT)
 
-💻 Technologies:
+💻 Technical Skills
 - Python
 - Java
-- HTML
-- CSS
+- HTML & CSS
 - Bootstrap
 - React.js
 - Node.js
 - MySQL
+- SQL Server
 - MongoDB
 
-🌍 Languages:
+🌍 Languages
 - English (C1)
 - German (TELC B2)
 - Malayalam (Native)
 
-🚀 Currently Learning:
-- Python for Everybody
+📚 Currently Learning
+- Python for Everybody (Coursera)
 - Git & GitHub
-- Full Stack Development
+- Software Development Fundamentals
 
-📫 Connect with me:
+🎯 Career Goal
+To build strong software development skills and gain practical experience through projects, internships, and future Werkstudent opportunities in Germany.
+
+🔗 Links
 - LinkedIn: linkedin.com/in/amaan-rasheed
 - Portfolio: amaan-rasheed.github.io
